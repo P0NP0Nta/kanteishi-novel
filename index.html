@@ -47,6 +47,21 @@
   #title p { margin:0; color:#cbba96; }
   #title button { font-family:inherit; font-size:17px; padding:12px 36px; cursor:pointer;
                   background:transparent; color:#e8c98a; border:1px solid #e8c98a; border-radius:8px; }
+
+  @media (orientation: portrait) {
+    #stage { width:100vw; height:82dvh; aspect-ratio:auto; border-radius:0; }
+    #text { font-size:13.5px; line-height:1.65; }
+    #name { font-size:12px; }
+    #textbox { min-height:19%; padding:10px 12px; }
+    #title { gap:10px; padding:12px; text-align:center; }
+    #title h1 { font-size:24px; }
+    #title p { font-size:12px; line-height:1.6; }
+    #title button { font-size:14px; padding:9px 22px; }
+    #choices button { font-size:15px; padding:11px 24px; }
+    #skip { font-size:11px !important; padding:6px 10px !important; }
+    #customer { height:104%; bottom:-30%; }
+    #man { height:98%; bottom:-28%; }
+  }
 </style>
 </head>
 <body>
