@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: kanteishi-novel
+    env: static
+    buildCommand: ""
+    staticPublishPath: ./
