@@ -440,7 +440,7 @@ const SCENES = {
   {
    "name": "",
    "text": "と、彼女は言った。私は何も言えなかった。彼女は立ち上がり、ドアの方へ歩いていった。ドアが開き、閉まる。その瞬間閉まるドアの向こうで、彼女が振り返った気がした。寂しそうに、しかし晴れやかに笑うその顔が見えた気がした。"
-  },
+  , "hide": "both"},
   {
    "name": "",
    "text": "店の中に、一人残された。机の上にはブローチが置かれていた布だけが残っている。青みがかったガラスの石は、もう彼女の手の中にある。私はパソコンの画面を閉じた。インタビューの記事は、もう見えなくなった。",
@@ -519,6 +519,7 @@ function showLine(line) {
   if (line.swallow) { const c=document.getElementById("cat"); c.src=IMGS.tubame; c.style.display="block"; }
   if (line.hide === "cat") document.getElementById("cat").style.display = "none";
   if (line.hide === "customer") customerEl.style.opacity = 0;
+  if (line.hide === "both") { customerEl.style.opacity = 0; manEl.style.opacity = 0; }
   if (line.hide === "man") manEl.style.opacity = 0;
   if (line.hide === "item") itemEl.style.display = "none";
   if (line.fade) fadeEl.style.opacity = 1;
@@ -586,6 +587,7 @@ document.getElementById("skip").onclick = () => {
   if (line.show === "cat") document.getElementById("cat").style.display = "block";
   if (line.hide === "cat") document.getElementById("cat").style.display = "none";
   if (line.hide === "customer") customerEl.style.opacity = 0;
+  if (line.hide === "both") { customerEl.style.opacity = 0; manEl.style.opacity = 0; }
     if (line.hide === "man") manEl.style.opacity = 0;
     if (line.fade) fadeEl.style.opacity = 1;
     if (line.face) { customerEl.src = IMGS[line.face]; customerEl.style.opacity = 1; }
@@ -593,6 +595,7 @@ document.getElementById("skip").onclick = () => {
     if (line.show === "cat") document.getElementById("cat").style.display = "block";
     if (line.hide === "cat") document.getElementById("cat").style.display = "none";
     if (line.hide === "customer") customerEl.style.opacity = 0;
+  if (line.hide === "both") { customerEl.style.opacity = 0; manEl.style.opacity = 0; }
     nameEl.textContent = line.name || "";
     fullText = line.text;
     textEl.textContent = splitText(line.text).pop();
