@@ -593,12 +593,13 @@ document.getElementById("skip").onclick = () => {
   clearInterval(typing); typing = null;
   let guard = 0;
   while (guard++ < 500) {
-    if (pending.length) { pending = []; }
+    if (pending.length) { pending.forEach(t => historyLog.push((t.name ? t.name + "：" : "") + t.text)); pending = []; }
     const lines = SCENES[scene];
     if (index >= lines.length) break;
     const line = lines[index];
     if (line.choice || line.end) { advance(); break; }
     index++;
+    if (line.text) historyLog.push((line.name ? line.name + "：" : "") + line.text);
     if (line.show === "customer") customerEl.style.opacity = 1;
     if (line.show === "item") itemEl.style.display = "block";
     if (line.hide === "item") itemEl.style.display = "none";
