@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 780" width="460" height="780">
+  <defs>
+    <linearGradient id="khair" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc"/><stop offset="65%" stop-color="#dce4ee"/><stop offset="100%" stop-color="#b4c2d4"/>
+    </linearGradient>
+    <linearGradient id="kskin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf4ee"/><stop offset="100%" stop-color="#ead2c4"/>
+    </linearGradient>
+    <linearGradient id="haori" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222a40"/><stop offset="55%" stop-color="#161b2b"/><stop offset="100%" stop-color="#0d101b"/>
+    </linearGradient>
+    <linearGradient id="kimono" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f2ec"/><stop offset="100%" stop-color="#d2cec4"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d8e0eb"/><stop offset="72%" stop-color="#f9fbff"/><stop offset="100%" stop-color="#f2c48d"/>
+    </linearGradient>
+    <filter id="fglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Fluffy white fox tail peeking behind -->
+  <path d="M265 535 C345 480, 415 440, 410 340 C406 278, 376 238, 360 228 C345 270, 326 320, 290 390 C272 426, 250 480, 255 535 Z" fill="url(#tail)" stroke="#6d7b91" stroke-width="2.2"/>
+  <path d="M360 228 C374 260, 378 290, 362 320" fill="none" stroke="#d98b4e" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+  <!-- Long silky silver back hair -->
+  <path d="M138 180 C122 250, 122 360, 140 445 L176 420 L284 420 L320 445 C338 360, 338 250, 322 180 C318 110, 276 74, 230 74 C184 74, 142 110, 138 180 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2.2"/>
+  <!-- Fox ears -->
+  <path d="M168 118 L142 22 C164 42, 186 72, 198 102 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M168 106 L151 44 C166 56, 178 76, 186 96 Z" fill="#e69e94" opacity="0.65"/>
+  <path d="M142 22 L154 58" stroke="#c84339" stroke-width="3.2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M292 118 L318 22 C296 42, 274 72, 262 102 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M292 106 L309 44 C294 56, 282 76, 274 96 Z" fill="#e69e94" opacity="0.65"/>
+  <path d="M318 22 L306 58" stroke="#c84339" stroke-width="3.2" opacity="0.6" stroke-linecap="round"/>
+  <!-- Neck -->
+  <path d="M208 250 L208 308 L252 308 L252 250 Z" fill="url(#kskin)"/>
+  <!-- Inner white kimono -->
+  <path d="M150 302 L230 282 L310 302 L342 766 L118 766 Z" fill="url(#kimono)" stroke="#7a7770" stroke-width="2"/>
+  <path d="M200 286 L248 415 L230 432 L182 292 Z" fill="#b82e2e" opacity="0.9"/>
+  <path d="M260 286 L220 400 L204 388 L244 290 Z" fill="#fffaf0" stroke="#999288" stroke-width="1.5"/>
+  <!-- Gold & crimson obi sash -->
+  <path d="M156 466 L304 466 L306 526 L154 526 Z" fill="#6b1f24" stroke="#360c10" stroke-width="2"/>
+  <path d="M156 488 L304 488 M156 504 L304 504" stroke="#d9b25f" stroke-width="3"/>
+  <!-- Dark indigo haori coat -->
+  <path d="M126 306 L184 282 L198 420 L182 762 L84 762 L78 520 L62 465 Z" fill="url(#haori)" stroke="#0b0d17" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M334 306 L276 282 L262 420 L278 762 L376 762 L382 520 L398 465 Z" fill="url(#haori)" stroke="#0b0d17" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Golden cloud accents on haori -->
+  <path d="M98 638 Q116 626 130 638 Q144 624 162 638" fill="none" stroke="#c9a252" stroke-width="2.5" opacity="0.55"/>
+  <path d="M300 668 Q318 656 332 668 Q346 654 364 668" fill="none" stroke="#c9a252" stroke-width="2.5" opacity="0.55"/>
+  <!-- Haori gold cord -->
+  <path d="M188 398 Q230 418 272 398" fill="none" stroke="#e0b860" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="230" cy="408" r="5" fill="#e8c370"/>
+  <!-- Small floating kitsunebi wisp near shoulder -->
+  <g filter="url(#fglow)" opacity="0.88">
+    <path d="M84 256 C92 238, 92 218, 86 202 C98 220, 108 238, 98 258 C94 266, 80 264, 84 256 Z" fill="#9be7ff"/>
+    <circle cx="91" cy="248" r="6" fill="#fff"/>
+  </g>
+  <!-- Face -->
+  <path d="M174 168 C174 226, 198 266, 230 268 C262 266, 286 226, 286 168 C286 122, 260 104, 230 104 C200 104, 174 122, 174 168 Z" fill="url(#kskin)" stroke="#9e8274" stroke-width="2"/>
+  <!-- Golden fox eyes (normal calm) -->
+  <path d="M186 184 Q202 178 218 188" fill="none" stroke="#2c2420" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="203" cy="193" rx="8.5" ry="6.5" fill="#3a2912"/>
+  <ellipse cx="203" cy="193" rx="6" ry="5.5" fill="#e3a83b"/>
+  <ellipse cx="203" cy="193" rx="2.2" ry="5" fill="#1c1206"/>
+  <circle cx="200" cy="190" r="1.8" fill="#fff"/>
+  <path d="M242 188 Q258 178 274 184" fill="none" stroke="#2c2420" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="257" cy="193" rx="8.5" ry="6.5" fill="#3a2912"/>
+  <ellipse cx="257" cy="193" rx="6" ry="5.5" fill="#e3a83b"/>
+  <ellipse cx="257" cy="193" rx="2.2" ry="5" fill="#1c1206"/>
+  <circle cx="254" cy="190" r="1.8" fill="#fff"/>
+  <!-- Faint red fox eyeliner -->
+  <path d="M183 185 L178 181 M277 185 L282 181" stroke="#b83b32" stroke-width="2" stroke-linecap="round"/>
+  <!-- Brows -->
+  <path d="M186 172 Q202 169 216 174" fill="none" stroke="#788496" stroke-width="2" stroke-linecap="round"/>
+  <path d="M244 174 Q258 169 274 172" fill="none" stroke="#788496" stroke-width="2" stroke-linecap="round"/>
+  <!-- Nose & composed mouth -->
+  <path d="M230 208 L228 220 L232 222" fill="none" stroke="#b89888" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M218 238 L242 237" fill="none" stroke="#8f5d52" stroke-width="2" stroke-linecap="round"/>
+  <!-- Front silver bangs -->
+  <path d="M162 162 C164 114, 194 84, 230 84 C266 84, 296 114, 298 162 C290 156, 282 146, 276 138 C274 166, 266 192, 258 202 C260 176, 256 150, 248 134 C242 158, 234 178, 226 186 C224 162, 218 142, 210 132 C202 156, 196 178, 190 188 C184 166, 178 146, 172 138 C168 152, 166 164, 162 162 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M170 150 C166 226, 162 288, 178 336 C182 296, 184 240, 186 196 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="1.6"/>
+  <path d="M290 150 C294 226, 298 288, 282 336 C278 296, 276 240, 274 196 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="1.6"/>
+</svg>

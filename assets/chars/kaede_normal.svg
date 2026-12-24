@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" width="420" height="760">
+  <defs>
+    <linearGradient id="hair" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#6b3e2e"/>
+      <stop offset="55%" stop-color="#4e2b20"/>
+      <stop offset="100%" stop-color="#351b14"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b97a5e" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#c9896c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#b97a5e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff0e5"/>
+      <stop offset="100%" stop-color="#f3d2be"/>
+    </linearGradient>
+    <linearGradient id="cardigan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7efe1"/>
+      <stop offset="60%" stop-color="#e8d8bf"/>
+      <stop offset="100%" stop-color="#d2be9e"/>
+    </linearGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b2635"/>
+      <stop offset="60%" stop-color="#6b1a27"/>
+      <stop offset="100%" stop-color="#4a1019"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e84b3c"/>
+      <stop offset="100%" stop-color="#9e1c1c"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Back hair -->
+  <path d="M126 175 C118 235, 114 290, 128 320 C142 308, 152 292, 160 282 L260 282 C268 292, 278 308, 292 320 C306 290, 302 235, 294 175 C292 108, 255 68, 210 68 C165 68, 128 108, 126 175 Z" fill="url(#hair)" stroke="#24110c" stroke-width="2.5"/>
+  <!-- Neck -->
+  <path d="M192 252 L192 300 C192 308, 228 308, 228 300 L228 252 Z" fill="url(#skin)"/>
+  <ellipse cx="210" cy="262" rx="22" ry="10" fill="#d9ad95" opacity="0.55"/>
+  <!-- Skirt -->
+  <path d="M140 500 L110 748 L310 748 L280 500 Z" fill="url(#skirt)" stroke="#2e0a10" stroke-width="2.5"/>
+  <path d="M168 500 L152 748 M196 500 L189 748 M224 500 L231 748 M252 500 L268 748" stroke="#420c14" stroke-width="2" opacity="0.6"/>
+  <path d="M140 502 L280 502 L283 516 L137 516 Z" fill="#3a1c17"/>
+  <!-- Cardigan & blouse -->
+  <path d="M148 302 C164 290, 184 285, 210 285 C236 285, 256 290, 272 302 L306 392 L322 490 L282 498 L272 418 L280 502 L140 502 L148 418 L138 498 L98 490 L114 392 Z" fill="url(#cardigan)" stroke="#6e5a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner white blouse -->
+  <path d="M184 286 L210 342 L236 286 L236 502 L184 502 Z" fill="#fffaf0" stroke="#c8bda9" stroke-width="1.5"/>
+  <path d="M184 286 L210 326 L236 286" fill="none" stroke="#c8bda9" stroke-width="2"/>
+  <!-- Ribbon bow -->
+  <path d="M210 324 L190 314 L186 332 Z M210 324 L230 314 L234 332 Z" fill="#a82832" stroke="#5e1118" stroke-width="1.5"/>
+  <circle cx="210" cy="324" r="4.5" fill="#c93944" stroke="#5e1118" stroke-width="1.2"/>
+  <path d="M207 328 L198 358 L206 355 Z M213 328 L222 358 L214 355 Z" fill="#a82832"/>
+  <!-- Hands -->
+  <path d="M104 490 C102 512, 114 524, 126 518 C134 514, 134 502, 132 492 Z" fill="url(#skin)" stroke="#b5836b" stroke-width="1.8"/>
+  <path d="M316 490 C318 512, 306 524, 294 518 C286 514, 286 502, 288 492 Z" fill="url(#skin)" stroke="#b5836b" stroke-width="1.8"/>
+  <!-- Cardigan buttons -->
+  <circle cx="177" cy="378" r="3" fill="#8c6d4c"/><circle cx="177" cy="414" r="3" fill="#8c6d4c"/><circle cx="177" cy="450" r="3" fill="#8c6d4c"/>
+  <!-- Small festival charm pouch -->
+  <path d="M262 502 L268 552 C268 566, 296 566, 296 552 L286 502 Z" fill="#d9b26f" stroke="#7a5828" stroke-width="1.8"/>
+  <path d="M267 518 L291 518" stroke="#8b2635" stroke-width="3"/>
+  <!-- Face -->
+  <path d="M156 172 C156 226, 178 266, 210 268 C242 266, 264 226, 264 172 C264 128, 240 108, 210 108 C180 108, 156 128, 156 172 Z" fill="url(#skin)" stroke="#a6725a" stroke-width="2"/>
+  <!-- Cheek blush -->
+  <ellipse cx="176" cy="214" rx="12" ry="6" fill="#f09289" opacity="0.32"/>
+  <ellipse cx="244" cy="214" rx="12" ry="6" fill="#f09289" opacity="0.32"/>
+  <!-- Eyes (normal) -->
+  <g>
+    <path d="M169 186 Q184 176 198 186" fill="none" stroke="#361c15" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="184" cy="194" rx="10" ry="11" fill="#4f291c"/>
+    <ellipse cx="184" cy="196" rx="7" ry="8" fill="#8c4e2b"/>
+    <circle cx="184" cy="194" r="4" fill="#26110a"/>
+    <circle cx="180" cy="190" r="2.6" fill="#fff"/>
+    <circle cx="188" cy="199" r="1.4" fill="#ffd9a0"/>
+
+    <path d="M222 186 Q236 176 251 186" fill="none" stroke="#361c15" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="236" cy="194" rx="10" ry="11" fill="#4f291c"/>
+    <ellipse cx="236" cy="196" rx="7" ry="8" fill="#8c4e2b"/>
+    <circle cx="236" cy="194" r="4" fill="#26110a"/>
+    <circle cx="232" cy="190" r="2.6" fill="#fff"/>
+    <circle cx="240" cy="199" r="1.4" fill="#ffd9a0"/>
+  </g>
+  <!-- Eyebrows -->
+  <path d="M170 172 Q184 167 196 172" fill="none" stroke="#4e2b20" stroke-width="2" stroke-linecap="round"/>
+  <path d="M224 172 Q236 167 250 172" fill="none" stroke="#4e2b20" stroke-width="2" stroke-linecap="round"/>
+  <!-- Nose & mouth -->
+  <path d="M210 212 L208 218 L211 220" fill="none" stroke="#c48f77" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M198 236 Q210 243 222 236" fill="none" stroke="#a65249" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Front bangs & side locks -->
+  <path d="M140 162 C142 108, 174 78, 210 78 C246 78, 278 108, 280 162 C272 156, 266 150, 258 142 C256 164, 248 182, 242 184 C244 166, 240 150, 232 138 C228 158, 222 174, 216 178 C214 160, 210 144, 204 134 C198 152, 192 172, 186 178 C182 162, 178 148, 174 138 C166 152, 160 166, 156 184 C150 176, 146 168, 140 162 Z" fill="url(#hair)" stroke="#24110c" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M150 155 C146 218, 140 264, 156 296 C158 270, 160 232, 162 192 Z" fill="url(#hair)" stroke="#24110c" stroke-width="1.8"/>
+  <path d="M270 155 C274 218, 280 264, 264 296 C262 270, 260 232, 258 192 Z" fill="url(#hair)" stroke="#24110c" stroke-width="1.8"/>
+  <ellipse cx="210" cy="126" rx="56" ry="12" fill="url(#hairHL)"/>
+  <!-- Red maple hairpin -->
+  <g transform="translate(256,142) rotate(18)" filter="url(#glow)">
+    <path d="M0 -18 L4 -6 L16 -10 L9 1 L18 9 L5 8 L2 18 L0 9 L-5 15 L-5 6 L-17 7 L-8 -2 L-14 -12 L-3 -7 Z" fill="url(#leaf)" stroke="#5c0e0e" stroke-width="1.2"/>
+    <circle cx="0" cy="2" r="2.2" fill="#ffd98a"/>
+  </g>
+</svg>

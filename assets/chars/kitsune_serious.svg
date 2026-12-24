@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 780" width="460" height="780">
+  <defs>
+    <linearGradient id="khair" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc"/><stop offset="65%" stop-color="#dce4ee"/><stop offset="100%" stop-color="#b4c2d4"/>
+    </linearGradient>
+    <linearGradient id="kskin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf4ee"/><stop offset="100%" stop-color="#ead2c4"/>
+    </linearGradient>
+    <linearGradient id="haori" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222a40"/><stop offset="55%" stop-color="#161b2b"/><stop offset="100%" stop-color="#0d101b"/>
+    </linearGradient>
+    <linearGradient id="kimono" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f2ec"/><stop offset="100%" stop-color="#d2cec4"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d8e0eb"/><stop offset="72%" stop-color="#f9fbff"/><stop offset="100%" stop-color="#f2c48d"/>
+    </linearGradient>
+    <filter id="fglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M265 535 C345 480, 415 440, 410 340 C406 278, 376 238, 360 228 C345 270, 326 320, 290 390 C272 426, 250 480, 255 535 Z" fill="url(#tail)" stroke="#6d7b91" stroke-width="2.2"/>
+  <path d="M360 228 C374 260, 378 290, 362 320" fill="none" stroke="#d98b4e" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+  <path d="M138 180 C122 250, 122 360, 140 445 L176 420 L284 420 L320 445 C338 360, 338 250, 322 180 C318 110, 276 74, 230 74 C184 74, 142 110, 138 180 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2.2"/>
+  <path d="M168 118 L142 22 C164 42, 186 72, 198 102 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M168 106 L151 44 C166 56, 178 76, 186 96 Z" fill="#e69e94" opacity="0.65"/>
+  <path d="M142 22 L154 58" stroke="#c84339" stroke-width="3.2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M292 118 L318 22 C296 42, 274 72, 262 102 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M292 106 L309 44 C294 56, 282 76, 274 96 Z" fill="#e69e94" opacity="0.65"/>
+  <path d="M318 22 L306 58" stroke="#c84339" stroke-width="3.2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M208 250 L208 308 L252 308 L252 250 Z" fill="url(#kskin)"/>
+  <path d="M150 302 L230 282 L310 302 L342 766 L118 766 Z" fill="url(#kimono)" stroke="#7a7770" stroke-width="2"/>
+  <path d="M200 286 L248 415 L230 432 L182 292 Z" fill="#b82e2e" opacity="0.9"/>
+  <path d="M260 286 L220 400 L204 388 L244 290 Z" fill="#fffaf0" stroke="#999288" stroke-width="1.5"/>
+  <path d="M156 466 L304 466 L306 526 L154 526 Z" fill="#6b1f24" stroke="#360c10" stroke-width="2"/>
+  <path d="M156 488 L304 488 M156 504 L304 504" stroke="#d9b25f" stroke-width="3"/>
+  <path d="M126 306 L184 282 L198 420 L182 762 L84 762 L78 520 L62 465 Z" fill="url(#haori)" stroke="#0b0d17" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M334 306 L276 282 L262 420 L278 762 L376 762 L382 520 L398 465 Z" fill="url(#haori)" stroke="#0b0d17" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M98 638 Q116 626 130 638 Q144 624 162 638" fill="none" stroke="#c9a252" stroke-width="2.5" opacity="0.55"/>
+  <path d="M300 668 Q318 656 332 668 Q346 654 364 668" fill="none" stroke="#c9a252" stroke-width="2.5" opacity="0.55"/>
+  <path d="M188 398 Q230 418 272 398" fill="none" stroke="#e0b860" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="230" cy="408" r="5" fill="#e8c370"/>
+  <!-- Intensified swirling foxfire wisps for serious state -->
+  <g filter="url(#fglow)" opacity="0.95">
+    <path d="M74 264 C84 238, 86 212, 78 188 C94 214, 108 238, 94 266 C88 276, 68 274, 74 264 Z" fill="#ffb86b"/>
+    <circle cx="84" cy="252" r="7" fill="#fff"/>
+    <path d="M372 192 C380 172, 380 152, 374 136 C386 154, 396 172, 386 194 C382 202, 368 200, 372 192 Z" fill="#a890ff"/>
+    <circle cx="379" cy="184" r="5.5" fill="#fff"/>
+  </g>
+  <path d="M174 168 C174 226, 198 266, 230 268 C262 266, 286 226, 286 168 C286 122, 260 104, 230 104 C200 104, 174 122, 174 168 Z" fill="url(#kskin)" stroke="#9e8274" stroke-width="2"/>
+  <!-- Sharp glowing golden eyes -->
+  <g filter="url(#fglow)">
+    <ellipse cx="203" cy="193" rx="8.5" ry="5.5" fill="#2e1805"/>
+    <ellipse cx="203" cy="193" rx="6" ry="4.8" fill="#ffc43b"/>
+    <ellipse cx="203" cy="193" rx="1.6" ry="4.6" fill="#140a02"/>
+    <ellipse cx="257" cy="193" rx="8.5" ry="5.5" fill="#2e1805"/>
+    <ellipse cx="257" cy="193" rx="6" ry="4.8" fill="#ffc43b"/>
+    <ellipse cx="257" cy="193" rx="1.6" ry="4.6" fill="#140a02"/>
+  </g>
+  <path d="M182 184 Q202 182 218 190 M278 184 Q258 182 242 190" fill="none" stroke="#2c2420" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M181 183 L175 178 M279 183 L285 178" stroke="#c8352b" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Furrowed serious eyebrows -->
+  <path d="M186 166 Q204 174 218 179" fill="none" stroke="#5b6678" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M274 166 Q256 174 242 179" fill="none" stroke="#5b6678" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M230 208 L228 220 L232 222" fill="none" stroke="#b89888" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M218 240 Q230 236 242 240" fill="none" stroke="#7a463c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M162 162 C164 114, 194 84, 230 84 C266 84, 296 114, 298 162 C290 156, 282 146, 276 138 C274 166, 266 192, 258 202 C260 176, 256 150, 248 134 C242 158, 234 178, 226 186 C224 162, 218 142, 210 132 C202 156, 196 178, 190 188 C184 166, 178 146, 172 138 C168 152, 166 164, 162 162 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M170 150 C166 226, 162 288, 178 336 C182 296, 184 240, 186 196 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="1.6"/>
+  <path d="M290 150 C294 226, 298 288, 282 336 C278 296, 276 240, 274 196 Z" fill="url(#khair)" stroke="#6b7a8f" stroke-width="1.6"/>
+</svg>

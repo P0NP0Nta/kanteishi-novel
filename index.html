@@ -669,5 +669,17 @@ document.getElementById("start4").onclick = () => {
   advance();
 };
 </script>
+<button id="bgmbtn" style="position:fixed;right:12px;bottom:12px;z-index:99;padding:8px 14px;border-radius:999px;border:1px solid #c9b083;background:rgba(20,16,12,.85);color:#f4efe3;cursor:pointer">♪ BGM ON</button>
+<div id="bgmcredit" style="position:fixed;left:12px;bottom:12px;z-index:99;font-size:11px;color:#ddd;text-shadow:0 1px 3px #000">Music: "Comfortable Mystery" / "Morning" / "Ishikari Lore" / "Eastern Thought" Kevin MacLeod (incompetech.com) CC BY 4.0</div>
+<script>
+(function(){
+ const tracks={start:'assets/bgm/comfortable_mystery.mp3',start2:'assets/bgm/morning.mp3',start3:'assets/bgm/ishikari_lore.mp3',start4:'assets/bgm/eastern_thought.mp3'};
+ const audio=new Audio(); audio.loop=true; audio.volume=0.15; audio.preload='none';
+ let on=true;
+ const btn=document.getElementById('bgmbtn');
+ btn.onclick=e=>{e.stopPropagation();on=!on;btn.textContent=on?'♪ BGM ON':'♪ BGM OFF';if(on&&audio.src)audio.play().catch(()=>{});else audio.pause();};
+ Object.keys(tracks).forEach(id=>{const el=document.getElementById(id);if(!el)return;el.addEventListener('click',()=>{audio.src=tracks[id];if(on)audio.play().catch(()=>{});});});
+})();
+</script>
 </body>
 </html>
